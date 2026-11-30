@@ -1,0 +1,8 @@
+TaskID,Name,Duration,Predecessors
+A,Finalize requirements,5,
+B,Prepare training materials,3,
+M,Requirements and training ready,0,A;B
+C,Build reporting module,4,M
+D,Build integration module,6,M
+E,System testing,3,C;D
+F,Go-live,1,E

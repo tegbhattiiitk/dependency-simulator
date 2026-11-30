@@ -1,0 +1,11 @@
+{
+  "name": "dependency-simulator",
+  "version": "1.0.0",
+  "description": "Local critical-path / slack calculator: load tasks and predecessors, see the critical path, simulate a delay.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}
